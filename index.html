@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dragones DC Basketball | Escuela de baloncesto en Usme</title>
+<meta name="description" content="Entrena con Dragones DC Basketball en La Aurora, Usme. Conoce nuestros equipos, la academia de baloncesto y la cancha Nueva Costarica en Bogotá.">
+<link rel="icon" href="assets/dragon.jpg">
+<link rel="preload" href="assets/mate.png" as="image">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!location.hash && matchMedia('(prefers-reduced-motion:no-preference)').matches) {
+  document.documentElement.classList.add('opening');
+  setTimeout(()=>document.documentElement.classList.remove('opening'),3000);
+}
+</script>
+</head>
+<body id="inicio">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<div class="perks flex items-center">
+  <a href="#categorias"><i data-lucide="users"></i>Formación por edades</a>
+  <a href="#club"><i data-lucide="trophy"></i>Liga de Baloncesto de Bogotá</a>
+  <a href="#contacto"><i data-lucide="map-pin"></i>La Aurora, Usme</a>
+</div>
+<header class="flex items-center justify-between">
+  <a class="brand flex items-center" href="#inicio" aria-label="Dragones DC Basketball, inicio">
+    <span class="logo"></span><span><span class="type">DRAGONES DC</span><small>BASKETBALL</small></span>
+  </a>
+  <nav class="flex items-center" id="links" aria-label="Principal">
+    <a href="#inicio" aria-current="page">Inicio</a>
+    <a href="#club">El club</a>
+    <button aria-haspopup="dialog" data-info="equipos">Equipos</button>
+    <a href="#categorias">Academia</a>
+    <button aria-haspopup="dialog" data-info="tienda">Tienda</button>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="tools flex items-center">
+    <a class="social" aria-label="Instagram de Dragones DC" target="_blank" rel="noopener" href="https://www.instagram.com/dragonesdc/"><i data-lucide="instagram"></i></a>
+    <a class="btn small" href="#contacto">Únete al club<i data-lucide="arrow-up-right"></i></a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Abrir menú"><i data-lucide="menu"></i><i data-lucide="x"></i></button>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero relative" aria-labelledby="slogan">
+    <div class="backdrop" aria-hidden="true"></div>
+    <div class="intro">
+      <div class="eyebrow"><b></b>Escuela de baloncesto</div>
+      <h1 id="slogan"><span class="type">RUGE EN</span> <span class="type">LA CANCHA.</span> <span class="type">JUGÁ SIN LÍMITES</span></h1>
+      <p>Entrena con Dragones DC en Usme, Bogotá.<br> Mejora tu técnica y compite en equipo.</p>
+      <div class="actions flex items-center">
+        <a href="#contacto" class="btn">Quiero entrenar<i data-lucide="arrow-up-right"></i></a>
+        <a href="#club" class="btn outline-btn">Conoce el club<i data-lucide="arrow-down"></i></a>
+      </div>
+    </div>
+    <svg width="0" height="0" class="defs" aria-hidden="true">
+      <defs><clipPath id="sole" clipPathUnits="objectBoundingBox">
+        <path d="M0 0H1V.88L.966 .905C.94 .958 .79 .984 .648 .992Q.46 1 .452 .971L.40 .95H0Z"/>
+      </clipPath></defs>
+    </svg>
+    <div class="player"><img fetchpriority="high" src="assets/mate.png" width="1122" height="1402" alt="Jugador de Dragones DC volando hacia el aro para un mate"></div>
+    <svg class="signature" viewBox="0 0 242 115" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M27 92Q64 1 57 12C53 10 19 42 15 39C13 34 77 -3 83 19C92 50 16 89 5 77Q2 68 77 49"/>
+      <path d="M53 77L75 43L66 65Q96 28 87 48Q79 67 89 59Q104 40 109 44C102 37 84 66 97 61L111 45Q96 78 124 47C118 37 99 72 116 61L129 44Q104 112 85 105C77 93 146 47 146 47C137 44 127 68 140 58C153 47 142 42 146 51Q153 54 160 43L150 62Q183 28 170 49Q156 74 187 45Q184 38 174 57C174 67 197 48 205 38Q194 37 201 52T191 61L229 42"/>
+      <path d="M39 93Q127 65 234 62L132 79M73 25L118 14"/>
+    </svg>
+  </section>
+
+  <section class="manifest" id="club" aria-labelledby="belief">
+    <div class="story reveal">
+      <div class="eyebrow"><b></b>El club</div>
+      <h2 id="belief"><span class="type">EL EQUIPO</span> <span class="type">EMPIEZA EN</span> <span class="type">EL BARRIO.</span></h2>
+      <p>Nos encontramos en la cancha Nueva Costarica, en La Aurora. Ahí aprendemos a leer el juego, a confiar en el pase y a defender juntos los colores de Usme.</p>
+      <button class="textlink" aria-haspopup="dialog" data-video><i data-lucide="circle-play"></i>Ver entrenamiento</button>
+    </div>
+    <button class="portrait reveal" data-image aria-label="Ampliar foto del jugador">
+      <img src="assets/cancha.jpg" width="1376" height="768" alt="Jugador con el uniforme de Dragones DC preparándose para lanzar">
+      <i data-lucide="expand"></i>
+    </button>
+    <div class="values">
+      <div class="value reveal"><i data-lucide="target"></i><div><strong>+<span data-count="10000">10.000</span></strong><p>Meta de tiros en equipo</p></div></div>
+      <a class="value reveal" href="#categorias"><i data-lucide="users"></i><div><strong><span data-count="3">3</span> categorías</strong><p>De iniciación a juvenil</p></div></a>
+      <a class="value reveal" href="#contacto"><i data-lucide="map-pin"></i><div><strong><span data-count="1">1</span> cancha</strong><p>La Aurora, Usme</p></div></a>
+    </div>
+  </section>
+
+  <section id="explora" class="block-section">
+    <div class="section-head flex items-center justify-between reveal">
+      <h2 class="type">MUNDO DRAGONES</h2>
+      <a class="textlink" href="https://www.instagram.com/dragonesdc/" target="_blank" rel="noopener">@dragonesdc<i data-lucide="arrow-up-right"></i></a>
+    </div>
+    <div class="tiles">
+      <button class="tile team reveal" aria-haspopup="dialog" data-info="equipos">
+        <img src="assets/mate.png" loading="lazy" alt="">
+        <span class="type">EQUIPOS</span><span>Ver equipos<i data-lucide="arrow-up-right"></i></span>
+      </button>
+      <a class="tile reveal" href="#categorias">
+        <video muted playsinline preload="metadata" src="assets/club.mp4#t=0.5" aria-hidden="true"></video>
+        <span class="type">ACADEMIA</span><span>Ver categorías<i data-lucide="arrow-down"></i></span>
+      </a>
+      <button class="tile reveal" aria-haspopup="dialog" data-info="tienda">
+        <img src="assets/bordado.jpg" loading="lazy" alt="">
+        <span class="type">TIENDA</span><span>Ver uniforme<i data-lucide="arrow-up-right"></i></span>
+      </button>
+    </div>
+  </section>
+  <template id="equipos">
+    <article><img src="assets/cartel.jpg" alt="Afiche de Dragones DC Basketball">
+      <div><h2>Nuestros equipos</h2><p>En Dragones DC entrenamos por edades. Consulta qué grupo te corresponde y pregunta por los cupos para competir en la Liga de Baloncesto de Bogotá.</p>
+      <a class="btn" href="#categorias">Elegir categoría<i data-lucide="arrow-down"></i></a></div>
+    </article>
+  </template>
+  <template id="tienda">
+    <article><img src="assets/bordado.jpg" alt="Bordado del uniforme de Dragones DC">
+      <div><h2>Uniforme del club</h2><p>Consulta tallas, precios y disponibilidad del uniforme de Dragones DC por mensaje directo en Instagram.</p>
+      <a class="btn" href="https://www.instagram.com/dragonesdc/" target="_blank" rel="noopener">Consultar uniforme<i data-lucide="instagram"></i></a></div>
+    </article>
+  </template>
+<section class="block-section" id="categorias">
+<div class="eyebrow"><b></b>Entrenamientos</div>
+<h2 class="type">CATEGORÍAS</h2>
+<p>Edades y tarifas de referencia. Confirma tu grupo y los horarios con el club.</p>
+<div id="groups"></div>
+</section>
+<section class="block-section split" id="contacto">
+<div><div class="eyebrow"><b></b>Contacto</div>
+<h2 class="type">ÚNETE AL CLUB</h2>
+<p>Ven a tu primera práctica. Escríbenos por Instagram para confirmar el horario y el cupo.</p>
+<a class="textlink" href="https://www.google.com/maps/search/?api=1&query=Cancha+Nueva+Costarica+La+Aurora+Usme+Bogota" target="_blank" rel="noopener"><i data-lucide="map-pin"></i>Cancha Nueva Costarica · La Aurora, Usme <i data-lucide="arrow-up-right"></i></a>
+<a class="textlink" href="https://www.instagram.com/dragonesdc/" target="_blank" rel="noopener"><i data-lucide="instagram"></i>@dragonesdc</a>
+</div>
+<form>
+<label for="group">Categoría de interés</label><select id="group"><option>Por definir</option></select>
+<label for="message">Tu mensaje</label><textarea rows="4" id="message" aria-describedby="hint" required></textarea>
+<button class="btn" type="submit">Compartir por WhatsApp <i data-lucide="message-circle"></i></button>
+<small id="hint">Selecciona el destinatario en WhatsApp. El número del club está pendiente de confirmación.</small>
+</form>
+</section>
+</main>
+<footer class="flex items-center justify-between"><a href="#inicio" class="brand flex items-center"><span class="logo"></span>Dragones DC Basketball</a><a href="#inicio" class="circle" aria-label="Volver arriba"><i data-lucide="arrow-up"></i></a></footer>
+<dialog aria-label="Galería"><button class="circle" aria-label="Cerrar"><i data-lucide="x"></i></button><div></div></dialog>
+
+<script src="assets/gsap.js"></script>
+<script src="assets/scroll.js"></script>
+<script src="assets/lucide.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+

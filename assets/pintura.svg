@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="none">
+<defs>
+  <filter id="ink" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".015 .25" numOctaves="3" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="105" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs>
+<g transform="rotate(-52 600 450)" fill="#C82319" filter="url(#ink)">
+  <path d="M-50 395L252 319 115 331 520 259 307 278 837 177 974 132 1310 104 1400 397 935 427 1228 443 770 466 902 484 390 486 604 454 117 479 268 441 7 461 187 418Z"/>
+  <path d="M-100 550L650 497 465 539 1359 474 1450 551 1230 539 1305 574 840 559 1042 582 519 552 688 575 50 616 300 570Z"/>
+  <path d="M111 247L1404 50 1321 89 887 125 618 203 685 178ZM0 664L919 595 600 635 837 640 385 635Z"/>
+  <path d="M560 705L1170 647 850 661 1240 608 1340 689Z" opacity=".6"/>
+</g></svg>
